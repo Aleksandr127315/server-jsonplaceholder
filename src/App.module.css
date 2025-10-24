@@ -1,0 +1,53 @@
+.app {
+	text-align: center;
+	max-width: 700px;
+	margin: 0 auto;
+	padding: 20px;
+}
+.container {
+	text-align: center;
+	font-size: 18px;
+}
+.title {
+	color: #333;
+	font-size: 32px;
+	font-weight: bold;
+	text-align: center;
+}
+
+.loader {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 25px;
+	height: 25px;
+	border: 5px solid gray;
+	border-radius: 50%;
+	border-left-color: transparent;
+	animation: loader 1s infinite;
+}
+
+@keyframes loader {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+.name {
+	color: blueviolet;
+	background-color: antiquewhite;
+}
+.email {
+	color: blue;
+}
+.city {
+	color: violet;
+	background-color: antiquewhite;
+}
+.company {
+	color: rebeccapurple;
+}
